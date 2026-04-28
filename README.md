@@ -1,6 +1,6 @@
-# ?? Automatic Smoke Detection and Exhaust Fan System
+# Automatic Smoke Detection and Exhaust Fan System
 
-## ?? Overview
+## Overview
 This project detects smoke using a gas sensor and automatically activates a buzzer and exhaust fan for safety.
 
 ## Components Used
